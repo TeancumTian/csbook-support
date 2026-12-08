@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>计算机科学全书 — 使用条款 Terms of Use</title>
+<meta name="description" content="《计算机科学全书》App 使用条款。Terms of use of the Bits to Qubits app.">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root {
+    color-scheme: light dark;
+    --paper: #F6F7F9; --surface: #FFFFFF; --sunken: #EDEFF3; --hair: #E1E4EA;
+    --ink: #14171F; --ink2: #565D6E; --ink3: #8B92A2;
+    --accent: #3D4EF5; --accent-soft: #E6E9FF; --en-bar: #C5CBFA;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #0D1017; --surface: #171B25; --sunken: #1F2431; --hair: #2A3040;
+      --ink: #E9EBF1; --ink2: #A0A8B8; --ink3: #687083;
+      --accent: #8A9DFF; --accent-soft: #1D2347; --en-bar: #343D7A;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font: 16px/1.7 -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    overflow-wrap: break-word;
+  }
+  /* 「从比特到量子」的渐变：App 封面同一组颜色 */
+  body::before { content: ""; display: block; height: 4px; background: linear-gradient(90deg, #3D4EF5, #7B3FF2, #12B5CB); }
+  main { max-width: 740px; margin: 0 auto; padding: 40px 18px 72px; }
+  h1, h2 { font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; }
+  h1 { font-size: 30px; margin: 0; }
+  h2 { font-size: 21px; margin: 44px 0 12px; }
+  h2 .en-title { font-weight: 500; font-size: 15px; color: var(--ink2); margin-left: 8px; letter-spacing: 0; }
+  p, li { margin: 0 0 12px; }
+  ul { padding-left: 1.3em; margin: 0 0 12px; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  .hero { display: flex; gap: 18px; align-items: center; }
+  .hero img { width: 76px; height: 76px; border-radius: 18px; flex: none; box-shadow: 0 0 0 0.5px var(--hair), 0 8px 18px -12px rgba(61, 78, 245, .55); }
+  .subtitle { color: var(--ink2); font-weight: 500; margin: 2px 0 0; }
+  .tag { color: var(--ink2); font-size: 13px; margin: 6px 0 0; }
+  nav.top { margin: 24px 0 0; font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+  nav.top a { padding: 5px 13px; border-radius: 999px; background: var(--surface); border: 1px solid var(--hair); text-decoration: none; white-space: nowrap; }
+  .card, .summary { background: var(--surface); border: 1px solid var(--hair); border-radius: 18px; padding: 20px 22px; margin-top: 24px; }
+  .card p:last-child, .summary p:last-child, .en:last-child { margin-bottom: 0; }
+  .summary + ul { margin-top: 16px; }
+  .en { border-left: 3px solid var(--en-bar); padding-left: 12px; color: var(--ink2); }
+  ul.en { padding-left: calc(12px + 1.3em); }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 12px; }
+  .stat { background: var(--surface); border: 1px solid var(--hair); border-radius: 14px; padding: 14px 16px 12px; }
+  .stat b { display: block; font-size: 26px; line-height: 1.2; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .stat > span { display: block; font-size: 13px; line-height: 1.45; color: var(--ink2); }
+  .hint { font-size: 14px; color: var(--ink2); }
+  details { background: var(--surface); border: 1px solid var(--hair); border-radius: 14px; padding: 0 18px; margin: 10px 0; }
+  summary { cursor: pointer; padding: 13px 0; list-style: none; display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; flex: none; color: var(--accent); font-size: 22px; line-height: 1.25; font-weight: 400; }
+  details[open] summary::after { content: "\2212"; }
+  details[open] summary { border-bottom: 1px solid var(--hair); margin-bottom: 14px; }
+  summary .q { font-weight: 600; }
+  summary .q span { display: block; font-weight: 400; font-size: 14px; color: var(--ink2); }
+  details p { font-size: 15px; }
+  details[open] { padding-bottom: 16px; }
+  details > p:last-child { margin-bottom: 0; }
+  .back { font-size: 14px; display: inline-block; margin-bottom: 20px; text-decoration: none; }
+  .contact { font-size: 18px; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--hair); font-size: 13px; color: var(--ink2); }
+  footer a { margin-right: 16px; white-space: nowrap; }
+  footer p { margin: 10px 0 0; }
+  @media (max-width: 560px) {
+    main { padding: 28px 16px 56px; }
+    h1 { font-size: 25px; }
+    h2 { font-size: 20px; }
+    h2 .en-title { display: block; margin: 2px 0 0; }
+    .hero { gap: 14px; }
+    .hero img { width: 64px; height: 64px; border-radius: 15px; }
+    .card, .summary { padding: 16px 16px; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    details { padding: 0 14px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="./">← 计算机科学全书 · 支持</a>
+  <h1>使用条款</h1>
+  <p class="subtitle" lang="en">Terms of Use · Bits to Qubits</p>
+  <p class="tag">生效日期 Effective date：2026-12-07</p>
+
+  <h2>许可协议 <span class="en-title" lang="en">License</span></h2>
+  <p>你通过 Apple 的 App Store 或 TestFlight 获得本 App。使用本 App 适用 Apple 的<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">标准最终用户许可协议</a>（Licensed Application End User License Agreement），以及本页的补充条款；通过 TestFlight 使用测试版时，还适用 Apple 的 TestFlight 条款。在遵守这些条款的前提下，你可以在自己拥有或管理的 Apple 设备上安装和使用本 App，用于个人学习。</p>
+  <p>本 App 免费，不含内购、订阅和广告，也不需要注册账号。</p>
+  <p class="en" lang="en">You obtain this app through Apple's App Store or TestFlight. Your use of the app is governed by Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Licensed Application End User License Agreement</a> (Standard EULA), together with the additional terms on this page; when you use a beta version through TestFlight, Apple's TestFlight terms apply as well. Subject to these terms, you may install and use the app on Apple devices you own or control, for your own learning.</p>
+  <p class="en" lang="en">The app is free, with no in-app purchases, subscriptions or ads, and it needs no account.</p>
+
+  <h2>内容说明 <span class="en-title" lang="en">About the content</span></h2>
+  <div class="summary">
+    <p><strong>本书是用来学习的教材，讲解计算机科学的原理、历史和工程实践，不构成工程、安全、法律、投资或其他专业建议。</strong>书中的代码示例、数字和案例用来说明概念；用到真实项目、生产系统或重要决定之前，请自己核实，并结合实际情况判断。</p>
+    <p class="en" lang="en"><strong>This book is a text for learning. It explains the principles, history and engineering practice of computer science, and it is not engineering, security, legal, investment or other professional advice.</strong> Its code examples, numbers and case studies illustrate concepts; before applying them to a real project, a production system or an important decision, verify them yourself and judge for your own situation.</p>
+  </div>
+  <ul>
+    <li>书里的代码示例是为学习准备的：你可以在自己的电脑上运行和修改它们来学习。它们不附带任何保证，未必适合直接用在生产环境里。</li>
+    <li>互动实验在你的设备上实际运行算法，但规模和参数是为教学简化过的；结果用来说明道理，不能当作性能数据或系统配置的依据。</li>
+    <li>安全与密码学部分讲到的攻击原理，是为了帮助理解和防御；请只在你自己的或已获授权的系统上练习。</li>
+  </ul>
+  <ul class="en" lang="en">
+    <li>The code examples in the book are for learning: you may run and modify them on your own computer to learn. They come with no warranty and may not be suitable for direct use in production.</li>
+    <li>The interactive labs run real algorithms on your device, but at sizes and with parameters simplified for teaching; their results illustrate ideas and should not be taken as performance data or as a basis for configuring a system.</li>
+    <li>The attack techniques described in the security and cryptography chapters are there to help you understand and defend; practice only on systems that are yours or that you are authorized to test.</li>
+  </ul>
+
+  <h2>准确性与勘误 <span class="en-title" lang="en">Accuracy and corrections</span></h2>
+  <p>我们尽力核对书中的事实、数字和代码。书里的数字分三种：有出处的事实，来源列在每章末尾的「来源与延伸阅读」里；构建本书时代码实际跑出来的结果，标「实测」；为说明道理而画的示意图和估算，标「示意」或「估算」，不代表真实数据。即便如此，内容仍可能有错误或遗漏；计算机技术变化很快，书中提到的工具、版本和数字也可能过时。发现错误请告诉我们，更正会放进之后的 App 更新里。</p>
+  <p class="en" lang="en">We work hard to check the facts, numbers and code in the book. Its numbers are of three kinds: facts with sources, listed under Sources and Further Reading at the end of each chapter; results the code actually produced when the book was built, marked “measured”; and schematics and estimates drawn to make a point, marked as such, which do not represent real data. Even so, the content may contain errors or omissions, and because computing changes quickly, the tools, versions and figures it mentions may become outdated. Please tell us if you find a mistake; corrections go into later updates of the app.</p>
+
+  <h2>内容与版权 <span class="en-title" lang="en">Content and rights</span></h2>
+  <p>书稿文字、图、互动实验以及 App 的设计和代码由作者制作，作者保留相关权利。未经许可，请勿复制、转载或用于商业用途。</p>
+  <p>书中提到的公司、产品、编程语言、协议和标准的名称归各自的所有者所有，在本书里只用于说明和讲解，不代表与本 App 有关联或获得其认可。「来源与延伸阅读」里的链接指向第三方网站，这些网站不由我们管理。Apple、iPhone、iPad、Mac、App Store 和 TestFlight 是 Apple Inc. 的商标。</p>
+  <p class="en" lang="en">The text, figures, interactive labs and the app's design and code were created by the author, who reserves all related rights. Please do not copy, republish or use them commercially without permission.</p>
+  <p class="en" lang="en">Names of companies, products, programming languages, protocols and standards mentioned in the book belong to their respective owners. They are used descriptively, for explanation only, and do not imply any affiliation with or endorsement of this app. Links under Sources and Further Reading lead to third-party websites that we do not control. Apple, iPhone, iPad, Mac, App Store and TestFlight are trademarks of Apple Inc.</p>
+
+  <h2>责任限制 <span class="en-title" lang="en">Limitation of liability</span></h2>
+  <p>本 App 及其内容按「现状」提供。在适用法律允许的范围内，我们不作任何明示或默示的保证，包括内容准确、完整、没有错误，或适合某一特定用途。在适用法律允许的最大范围内，对于因使用或无法使用本 App 及其内容而产生的任何间接、附带或后果性损失（包括学习记录或笔记的丢失），作者不承担责任。学习记录只保存在你的设备上，重要的进度和笔记请用「导出备份」自己留一份。本条不排除或限制依法不能排除或限制的责任。</p>
+  <p class="en" lang="en">The app and its content are provided “as is.” To the extent permitted by applicable law, we make no warranties, express or implied, including that the content is accurate, complete or error-free, or fit for a particular purpose. To the fullest extent permitted by applicable law, the author is not liable for any indirect, incidental or consequential loss arising from the use of, or inability to use, the app and its content, including loss of learning records or notes. Your records are stored only on your device, so use Export backup to keep your own copy of progress and notes that matter to you. Nothing in this section excludes or limits liability that cannot be excluded or limited by law.</p>
+
+  <h2>条款变更 <span class="en-title" lang="en">Changes</span></h2>
+  <p>如果本条款有变化，我们会在本页公布新版本并更新生效日期。</p>
+  <p class="en" lang="en">If these terms change, we will post the new version on this page and update the effective date.</p>
+
+  <h2>联系我们 <span class="en-title" lang="en">Contact</span></h2>
+  <p><a href="mailto:dongxiyunei@gmail.com?subject=%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6%E5%85%A8%E4%B9%A6%20%E5%8F%8D%E9%A6%88">dongxiyunei@gmail.com</a></p>
+
+  <footer>
+    <a href="./">支持 Support</a><a href="privacy.html">隐私政策 Privacy</a>
+    <p>© 2026 TeancumTian</p>
+  </footer>
+</main>
+</body>
+</html>

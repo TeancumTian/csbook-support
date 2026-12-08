@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>计算机科学全书 — 支持 Support</title>
+<meta name="description" content="《计算机科学全书》App 支持页：常见问题、联系方式。Support for the Bits to Qubits app.">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root {
+    color-scheme: light dark;
+    --paper: #F6F7F9; --surface: #FFFFFF; --sunken: #EDEFF3; --hair: #E1E4EA;
+    --ink: #14171F; --ink2: #565D6E; --ink3: #8B92A2;
+    --accent: #3D4EF5; --accent-soft: #E6E9FF; --en-bar: #C5CBFA;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #0D1017; --surface: #171B25; --sunken: #1F2431; --hair: #2A3040;
+      --ink: #E9EBF1; --ink2: #A0A8B8; --ink3: #687083;
+      --accent: #8A9DFF; --accent-soft: #1D2347; --en-bar: #343D7A;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font: 16px/1.7 -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    overflow-wrap: break-word;
+  }
+  /* 「从比特到量子」的渐变：App 封面同一组颜色 */
+  body::before { content: ""; display: block; height: 4px; background: linear-gradient(90deg, #3D4EF5, #7B3FF2, #12B5CB); }
+  main { max-width: 740px; margin: 0 auto; padding: 40px 18px 72px; }
+  h1, h2 { font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; }
+  h1 { font-size: 30px; margin: 0; }
+  h2 { font-size: 21px; margin: 44px 0 12px; }
+  h2 .en-title { font-weight: 500; font-size: 15px; color: var(--ink2); margin-left: 8px; letter-spacing: 0; }
+  p, li { margin: 0 0 12px; }
+  ul { padding-left: 1.3em; margin: 0 0 12px; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  .hero { display: flex; gap: 18px; align-items: center; }
+  .hero img { width: 76px; height: 76px; border-radius: 18px; flex: none; box-shadow: 0 0 0 0.5px var(--hair), 0 8px 18px -12px rgba(61, 78, 245, .55); }
+  .subtitle { color: var(--ink2); font-weight: 500; margin: 2px 0 0; }
+  .tag { color: var(--ink2); font-size: 13px; margin: 6px 0 0; }
+  nav.top { margin: 24px 0 0; font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+  nav.top a { padding: 5px 13px; border-radius: 999px; background: var(--surface); border: 1px solid var(--hair); text-decoration: none; white-space: nowrap; }
+  .card, .summary { background: var(--surface); border: 1px solid var(--hair); border-radius: 18px; padding: 20px 22px; margin-top: 24px; }
+  .card p:last-child, .summary p:last-child, .en:last-child { margin-bottom: 0; }
+  .summary + ul { margin-top: 16px; }
+  .en { border-left: 3px solid var(--en-bar); padding-left: 12px; color: var(--ink2); }
+  ul.en { padding-left: calc(12px + 1.3em); }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 12px; }
+  .stat { background: var(--surface); border: 1px solid var(--hair); border-radius: 14px; padding: 14px 16px 12px; }
+  .stat b { display: block; font-size: 26px; line-height: 1.2; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .stat > span { display: block; font-size: 13px; line-height: 1.45; color: var(--ink2); }
+  .hint { font-size: 14px; color: var(--ink2); }
+  details { background: var(--surface); border: 1px solid var(--hair); border-radius: 14px; padding: 0 18px; margin: 10px 0; }
+  summary { cursor: pointer; padding: 13px 0; list-style: none; display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; flex: none; color: var(--accent); font-size: 22px; line-height: 1.25; font-weight: 400; }
+  details[open] summary::after { content: "\2212"; }
+  details[open] summary { border-bottom: 1px solid var(--hair); margin-bottom: 14px; }
+  summary .q { font-weight: 600; }
+  summary .q span { display: block; font-weight: 400; font-size: 14px; color: var(--ink2); }
+  details p { font-size: 15px; }
+  details[open] { padding-bottom: 16px; }
+  details > p:last-child { margin-bottom: 0; }
+  .back { font-size: 14px; display: inline-block; margin-bottom: 20px; text-decoration: none; }
+  .contact { font-size: 18px; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--hair); font-size: 13px; color: var(--ink2); }
+  footer a { margin-right: 16px; white-space: nowrap; }
+  footer p { margin: 10px 0 0; }
+  @media (max-width: 560px) {
+    main { padding: 28px 16px 56px; }
+    h1 { font-size: 25px; }
+    h2 { font-size: 20px; }
+    h2 .en-title { display: block; margin: 2px 0 0; }
+    .hero { gap: 14px; }
+    .hero img { width: 64px; height: 64px; border-radius: 15px; }
+    .card, .summary { padding: 16px 16px; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    details { padding: 0 14px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <img src="icon.png" alt="计算机科学全书 App 图标">
+    <div>
+      <h1>计算机科学全书</h1>
+      <p class="subtitle" lang="en">Bits to Qubits</p>
+      <p class="tag">iPhone · iPad · Mac App 支持页 · Support</p>
+    </div>
+  </header>
+  <nav class="top"><a href="#faq">常见问题 FAQ</a><a href="#contact">联系我们 Contact</a><a href="privacy.html">隐私政策 Privacy</a><a href="terms.html">使用条款 Terms</a></nav>
+
+  <div class="card">
+    <p>《计算机科学全书：从比特到量子》的原生 App：全书 8 卷 187 章，拆成一次读一节的小页，配 195 个可以动手的互动实验。它有专注模式、朗读、专注冲刺计时、中英对照阅读、间隔复习卡、术语表、全书搜索和笔记；内容全部装在 App 里，离线可读，不用注册。</p>
+    <p class="en" lang="en">The native app for <i>The Complete Book of Computer Science: From Bits to Qubits</i>: 187 chapters in 8 volumes, read one short section at a time, with 195 hands-on interactive labs. It has a focus mode, read-aloud, a sprint timer, Chinese, English or side-by-side reading, spaced-repetition review cards, a glossary, full-text search and notes; everything is inside the app, works offline and needs no account.</p>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><b>187</b><span>章 · <span lang="en">chapters</span></span></div>
+    <div class="stat"><b>8</b><span>卷 · <span lang="en">volumes</span></span></div>
+    <div class="stat"><b>195</b><span>个互动实验 · <span lang="en">labs</span></span></div>
+    <div class="stat"><b>434</b><span>条术语 · <span lang="en">glossary terms</span></span></div>
+  </div>
+
+  <h2 id="faq">常见问题 <span class="en-title" lang="en">FAQ</span></h2>
+  <p class="hint">下面说的「我的」，是「今日」页右上角的人像按钮。Mac 上的「设置」也可以从菜单栏打开（⌘,）。</p>
+  <p class="hint en" lang="en">“Me” below is the person button at the top right of the Today page. On a Mac, Settings can also be opened from the menu bar (⌘,).</p>
+
+  <details>
+    <summary><span class="q">需要什么设备和系统？<span lang="en">Which devices and system versions does it need?</span></span></summary>
+    <p>iPhone、iPad 和 Mac 都能用，需要 iOS 26、iPadOS 26 或 macOS 26 及更新的系统。Mac 版是原生 App，菜单栏里有「阅读」和「前往」两个菜单，常用操作都有键盘快捷键。</p>
+    <p class="en" lang="en">iPhone, iPad and Mac, running iOS 26, iPadOS 26 or macOS 26 or later. The Mac version is a native app, with Reading and Go menus in the menu bar and keyboard shortcuts for common actions.</p>
+  </details>
+
+  <details>
+    <summary><span class="q">需要联网吗？<span lang="en">Does it need the internet?</span></span></summary>
+    <p>不需要。全书的正文、图和实验都装在 App 里，没有网络也能读书、做实验和复习；App 本身不连接任何服务器。唯一会用到网络的地方，是每章读完页「来源与延伸阅读」里列出的网址：点一下，系统会用浏览器打开它。</p>
+    <p class="en" lang="en">No. The text, figures and labs are all inside the app, so reading, labs and review work without a connection, and the app itself connects to no server. The only time the network is involved is when you tap a web address listed under Sources and Further Reading on a chapter's finish page: the system opens it in your browser.</p>
+  </details>
+
+  <details>
+    <summary><span class="q">进度、笔记和复习卡存在哪里？会在设备之间同步吗？<span lang="en">Where are my progress, notes and review cards stored? Do they sync between devices?</span></span></summary>
+    <p>都只存在当前这台设备上：读完的小节、经验值和连续天数、收藏和笔记、复习卡的安排、实验记录和各项设置。App 没有账号，也不使用 iCloud 同步，所以 iPhone、iPad 和 Mac 上的进度各记各的，不会自动同步。</p>
+    <p>想把进度带到另一台设备：在「我的 → 设置 → 数据」里点「导出备份」，存成一个 JSON 文件，再到另一台设备上点「导入备份」。导入是替换，不是合并：那台设备上原有的进度会被备份里的内容换掉，不能撤销。在 iPhone 和 iPad 上，删除 App 会连同这些记录一起删掉，想保留的话先导出一份。</p>
+    <p class="en" lang="en">Only on the device you are using: sections read, XP and streak, bookmarks and notes, the review-card schedule, lab records and your settings. The app has no account and does not use iCloud sync, so your iPhone, iPad and Mac each keep their own progress and nothing syncs automatically.</p>
+    <p class="en" lang="en">To move progress to another device, go to Me → Settings → Data and tap Export backup to save a JSON file, then tap Import backup on the other device. Importing replaces rather than merges: whatever was on that device is overwritten by the backup, and this cannot be undone. On iPhone and iPad, deleting the app deletes these records too, so export a backup first if you want to keep them.</p>
+  </details>
+
+  <details>
+    <summary><span class="q">怎么换正文语言和界面语言？<span lang="en">How do I change the reading language and the interface language?</span></span></summary>
+    <p>正文语言有三种：「中文」「English」和「对照」（中文在上、英文在下）。可以在「我的 → 设置 → 阅读 → 正文语言」里选，也可以在阅读时点右上角的「更多」直接选，或者点阅读器右下角的「阅读设置」。单语模式下，点一下某一段就能看这一段的译文。Mac 的「阅读」菜单里还有「只看中文」「English Only」「中英对照」三项（⌥⌘1 / 2 / 3）。</p>
+    <p>界面语言跟随系统：系统是中文就显示中文，其他语言显示英文，App 里没有单独的开关。想只给这个 App 换语言，iPhone 和 iPad 在系统「设置 → App → 计算机科学全书 → 语言」里选（系统里添加了不止一种语言时才有这一项）；Mac 在「系统设置 → 通用 → 语言与地区 → 应用程序」里添加。</p>
+    <p class="en" lang="en">The book text has three modes: 中文, English and Both (Chinese with English underneath). Choose one in Me → Settings → Reading → Book language, from the More menu at the top right of the reader, or in Reading Settings at the bottom right of the reader. In a single-language mode, tap a paragraph to see its translation. On a Mac, the Reading menu also has Chinese Only, English Only and Bilingual (⌥⌘1 / 2 / 3).</p>
+    <p class="en" lang="en">The interface follows your system language: Chinese on a Chinese system, English otherwise. There is no switch for it in the app. To set a language for this app only, on iPhone or iPad go to the system Settings → Apps → Bits to Qubits → Language (shown only when the system has more than one language added); on a Mac, use System Settings → General → Language &amp; Region → Applications.</p>
+  </details>
+
+  <details>
+    <summary><span class="q">专注模式是什么？在哪里开？<span lang="en">What is focus mode, and where do I turn it on?</span></span></summary>
+    <p>专注模式只让屏幕中间的那一段保持清楚，上下的内容变淡。眼睛不用在整页字里找位置，更容易读下去。阅读时点右上角「更多」→「专注模式」打开，再点「关闭专注模式」关掉；「阅读设置」和「我的 → 设置 → 阅读辅助」里也有同一个开关。Mac 上是「阅读 → 专注模式」（⌥⌘F）。</p>
+    <p class="en" lang="en">Focus mode keeps the paragraph in the middle of the screen sharp and dims the text above and below it. Your eyes don't have to hunt for their place, which makes the text easier to stay with. While reading, tap More at the top right → Focus Mode to turn it on, and Turn Off Focus Mode to switch back; the same switch is in Reading Settings and in Me → Settings → Reading aids. On a Mac, use Reading → Focus Mode (⌥⌘F).</p>
+  </details>
+
+  <details>
+    <summary><span class="q">朗读怎么用？<span lang="en">How does read-aloud work?</span></span></summary>
+    <p>打开任意一节，点右上角的喇叭按钮「朗读」。App 会把这一节的标题、结论和正文一段一段读出来（代码、图和表格会跳过），正在读的那一段有底色，页面会跟着滚动。屏幕底部会出现一个播放条，可以回到上一段、暂停或继续、跳到下一段、停止。正文语言选「English」时读英文，选「中文」或「对照」时读中文。</p>
+    <p>语速在「我的 → 设置 → 朗读 → 语速」里调，下面的「试听一句」可以先听听效果。Mac 上是「阅读 → 朗读 / 暂停」（⇧⌘R）。</p>
+    <p class="en" lang="en">Open any section and tap the speaker button, Read Aloud, at the top right. The app reads the section's title, conclusion and text one paragraph at a time (code, figures and tables are skipped), highlights the paragraph being read and scrolls to keep up. A small bar appears at the bottom of the screen with controls for previous paragraph, pause or resume, next paragraph and stop. It reads English when the book language is English, and Chinese when it is 中文 or Both.</p>
+    <p class="en" lang="en">Adjust the speed in Me → Settings → Read aloud → Speaking rate; Play a sample just below lets you hear it first. On a Mac, use Reading → Read Aloud / Pause (⇧⌘R).</p>
+  </details>
+
+  <details>
+    <summary><span class="q">想换一个更自然的朗读声音，或者朗读没有声音？<span lang="en">Can I get a more natural voice? What if there is no sound?</span></span></summary>
+    <p>朗读用的是系统自带的语音，在设备上合成。App 里没有单独的声音选项，用的是系统给中文（普通话）和英语（美国）的默认声音。想要更自然的声音，可以在系统里下载音质更高的版本：iPhone 和 iPad 打开系统「设置 → 辅助功能 → 阅读与朗读 → 声音」，选好语言，下载并选中标着「优化音质」或「高音质」的声音；Mac 在「系统设置」的同一处，通过「系统声音」来管理。不同的系统版本里，这两级的名字也可能显示为「无障碍」和「朗读内容」。</p>
+    <p>没有声音时，先把媒体音量调大，再看看是不是连着蓝牙耳机或音箱。</p>
+    <p class="en" lang="en">Read-aloud uses the system's built-in voices and is synthesized on the device. The app has no voice picker of its own: it uses the system's default voice for Chinese (Mandarin) and for English (US). For a more natural voice, download a higher-quality one in the system: on iPhone and iPad, go to Settings → Accessibility → Read &amp; Speak → Voices (called Spoken Content on some system versions), pick the language, then download and select a voice marked Enhanced or Premium; on a Mac, look in the same place in System Settings and manage voices from System voice.</p>
+    <p class="en" lang="en">If you hear nothing, turn up the media volume and check whether Bluetooth headphones or a speaker are connected.</p>
+  </details>
+
+  <details>
+    <summary><span class="q">专注冲刺（计时器）怎么用？<span lang="en">How does the Focus Sprint timer work?</span></span></summary>
+    <p>专注冲刺是一个 5、10、15 或 25 分钟的倒计时：这段时间只做一件事，读书或者做一个实验，到点就可以停。入口有三处：「今日」页的「专注冲刺」卡片，阅读时右上角「更多」→「专注冲刺」，以及「我的 → 工具 → 专注冲刺」；Mac 上是「前往 → 专注冲刺」（⇧⌘P）。</p>
+    <p>选好时间后开始，然后可以点「收起」回去读书，计时不会停，剩余时间显示在阅读器的右上角。时间到了，这一次记为完成，得到 20 点经验值；中途点「提前结束」的那一次不算。倒计时只在 App 里进行，App 不发系统通知，所以你切到别的 App 时它不会提醒你。</p>
+    <p class="en" lang="en">A Focus Sprint is a countdown of 5, 10, 15 or 25 minutes: for that stretch you do one thing only, reading or working through a lab, and when time is up you can stop. Start one from the Focus Sprint card on the Today page, from More → Focus Sprint at the top right of the reader, or from Me → Tools → Focus Sprint; on a Mac, use Go → Focus Sprint (⇧⌘P).</p>
+    <p class="en" lang="en">Pick a length and start, then tap Hide and go back to reading: the timer keeps running and the time left shows at the top right of the reader. When time is up, the sprint counts as finished and earns 20 XP; a sprint you stop with End early does not count. The countdown lives inside the app, which sends no system notifications, so it will not alert you while you are in another app.</p>
+  </details>
+
+  <details>
+    <summary><span class="q">怎么收藏段落、写笔记？<span lang="en">How do I bookmark a passage or write a note?</span></span></summary>
+    <p>阅读时长按一段正文（Mac 上点右键），在菜单里选「收藏这一段」或「写笔记」；写了笔记的段落会自动收藏。之后在「我的 → 收藏与笔记」里按章查看，点一条就回到原文。收藏和笔记只存在这台设备上，导出的备份里会带上它们。</p>
+    <p class="en" lang="en">While reading, touch and hold a paragraph (right-click on a Mac) and choose Bookmark or Add Note; a paragraph with a note is bookmarked automatically. Find them later under Me → Bookmarks &amp; Notes, grouped by chapter, and tap one to go back to the text. Bookmarks and notes are stored only on this device and are included in an exported backup.</p>
+  </details>
+
+  <details>
+    <summary><span class="q">复习卡是怎么安排的？<span lang="en">How are review cards scheduled?</span></span></summary>
+    <p>每读完一节（点底部的「读完，下一节」），这一节的结论卡和检查点会自动进入复习队列；答错的检查点也会进队列。有卡片到期时，在「复习」页点「开始复习」，翻面看答案后选「记得」或「没记住」：记得的卡隔 1、3、7、15、30 天再出现，一次比一次久；没记住的 10 分钟后回到队列。「复习」页里还可以随机抽卡、按章复习，或者把术语表里的 434 条术语当卡片来背。</p>
+    <p class="en" lang="en">Each time you finish a section (the Done, Next button at the bottom), its takeaway and checkpoint cards join your review queue automatically, as does any checkpoint you got wrong. When cards are due, open the Review tab and tap Start review; flip a card, then choose Got it or Missed it. Cards you remember come back after 1, 3, 7, 15 and then 30 days, a little longer each time; a card you missed returns to the queue 10 minutes later. From Review you can also shuffle cards, review by chapter, or study the glossary's 434 terms as cards.</p>
+  </details>
+
+  <details>
+    <summary><span class="q">实验显示不对，或者某一章有错，怎么办？<span lang="en">What if a lab looks wrong or a chapter has an error?</span></span></summary>
+    <p>请告诉我们，最好附一张截图。发邮件时写上是哪一章哪一节（比如「§ 15.3」）或者哪个实验，再加上设备型号、系统版本和 App 版本，我们就能更快找到问题；App 版本和书稿版本显示在「我的 → 关于」页的顶部。正在用 TestFlight 测试版的话，用下一条说的 Beta 版反馈更方便。书里的事实错误、读着不通顺的译文、实验算出来的结果不对，都欢迎指出。</p>
+    <p class="en" lang="en">Please tell us, ideally with a screenshot. In an email, say which chapter and section (for example “§ 15.3”) or which lab, plus your device model, system version and app version, and we can find the problem much faster; the app and manuscript versions are shown at the top of Me → About. If you are on the TestFlight beta, the beta feedback described in the next answer is the easiest way. Factual errors in the book, awkward translations and labs that compute a wrong result are all worth reporting.</p>
+  </details>
+
+  <details>
+    <summary><span class="q">TestFlight 测试期间怎么发反馈？<span lang="en">How do I send feedback during the TestFlight beta?</span></span></summary>
+    <p>在 iPhone 或 iPad 上：在出问题的画面截一张屏，点开截图预览，点「完成」，然后选「共享 Beta 版反馈」，写几句说明再提交。也可以打开 TestFlight App，点进「计算机科学全书」，选「发送 Beta 版反馈」；Mac 上同样是在 TestFlight App 里选中本 App 后发送。反馈会经 Apple 的 TestFlight 发给开发者，并带上设备型号、系统版本等信息；发不发、写什么，都由你决定。</p>
+    <p class="en" lang="en">On iPhone or iPad, take a screenshot of the screen that looks wrong, open the screenshot preview, tap Done, then choose Share Beta Feedback, add a few words and submit. You can also open the TestFlight app, select Bits to Qubits and choose Send Beta Feedback; on a Mac, do the same from the TestFlight app. Feedback travels through Apple's TestFlight to the developer along with details such as your device model and system version; whether to send it, and what to write, is up to you.</p>
+  </details>
+
+  <details>
+    <summary><span class="q">怎么重置进度？<span lang="en">How do I reset my progress?</span></span></summary>
+    <p>打开「我的 → 设置 → 数据 → 清空全部进度」并确认。读完的小节、经验值和连续天数、收藏和笔记、复习卡、实验记录都会删除，不能撤销；各项设置会保留。想留一份的话，先点「导出备份」。只想把某一节改回未读，在那一节的末尾点「取消标记」就行。</p>
+    <p class="en" lang="en">Go to Me → Settings → Data → Erase all progress and confirm. Sections read, XP and streak, bookmarks and notes, review cards and lab records are all deleted, and this cannot be undone; your settings are kept. Tap Export backup first if you want a copy. To mark just one section as unread, tap Unmark at the end of that section.</p>
+  </details>
+
+  <details>
+    <summary><span class="q">收费吗？<span lang="en">Is it free?</span></span></summary>
+    <p>免费。App 里没有内购，没有订阅，没有广告，也不需要注册账号；全书 187 章和 195 个实验都可以直接用。</p>
+    <p class="en" lang="en">Yes. The app has no in-app purchases, no subscription, no ads and no account; all 187 chapters and 195 labs are open to use.</p>
+  </details>
+
+  <h2 id="contact">联系我们 <span class="en-title" lang="en">Contact</span></h2>
+  <p>问题、建议和勘误都可以发邮件 · <span lang="en">Questions, feedback and corrections:</span></p>
+  <p class="contact"><a href="mailto:dongxiyunei@gmail.com?subject=%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6%E5%85%A8%E4%B9%A6%20%E5%8F%8D%E9%A6%88">dongxiyunei@gmail.com</a></p>
+
+  <footer>
+    <a href="privacy.html">隐私政策 Privacy</a><a href="terms.html">使用条款 Terms</a>
+    <p>© 2026 TeancumTian</p>
+  </footer>
+</main>
+</body>
+</html>
