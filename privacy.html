@@ -96,26 +96,30 @@
   </div>
 
   <h2>保存在你设备上的数据 <span class="en-title" lang="en">Data on your device</span></h2>
-  <p>下面这些内容只保存在你自己的设备上，不会上传，开发者看不到：</p>
+  <p>下面这些内容保存在你自己的设备上，开发者看不到（打开 iCloud 同步时，还会有一份放在你自己的 iCloud 里，见下文）：</p>
   <ul>
     <li>阅读进度：读完的小节、每章读到哪里、最近打开的章节；</li>
-    <li>学习记录：经验值、每天的活动和连续天数、检查点的作答、看过答案的思考题、实验的完成记录、专注冲刺的次数；</li>
+    <li>学习记录：经验值、每天的活动和连续天数、检查点的作答、看过答案的思考题、实验的完成记录、专注冲刺的次数、章末小测的成绩、选择的学习路线；</li>
     <li>你写的内容：收藏的段落和笔记；</li>
     <li>复习安排：每张复习卡下一次什么时候到期；</li>
-    <li>设置：正文语言、字体、字号、行距、外观、专注模式、朗读语速、每日目标等，以及最近的搜索词。</li>
+    <li>设置：正文语言、字体、字号、行距、外观、专注模式、朗读语速、每日目标、提醒时间等，以及最近的搜索词。</li>
   </ul>
   <p>在 iPhone 和 iPad 上，删除 App 会把它们一并删除。「我的 → 设置 → 数据 → 清空全部进度」会删除进度、收藏、笔记、复习卡和实验记录（设置保留）；最近的搜索词可以在「搜索」页点「清空」。在 Mac 上，这些数据放在 App 自己的沙盒容器里，想确保清除，可以先在 App 里清空再删除 App。</p>
-  <p>App 不使用 iCloud 同步，各台设备上的数据互不相通。如果你用 iCloud 云备份、电脑或时间机器备份整台设备，App 的数据会和其他 App 的数据一样包含在你自己的备份里；这由系统和你的 Apple 账户处理，开发者接触不到。</p>
-  <p class="en" lang="en">The following is stored only on your own device. It is never uploaded and the developer cannot see it:</p>
+  <h3>iCloud 同步</h3>
+  <p>「设置 → iCloud 同步」打开时（默认打开，可以随时关掉），App 会把进度、学习记录、收藏、笔记和复习安排存一份到你自己的 iCloud 里（Apple 的 iCloud 键值存储），让你登录同一个 Apple 账户的其他设备接着读。这份数据由 Apple 的系统服务在你的设备和你的 iCloud 之间传送，只有你的 Apple 账户能读取；App 没有自己的服务器，开发者看不到。字号、外观这些设置不同步，每台设备各管各的。关掉同步后，这台设备不再读写 iCloud 里的那一份；「清空全部进度」会同时清空你其他设备上的进度。</p>
+  <p>如果你用 iCloud 云备份、电脑或时间机器备份整台设备，App 的数据会和其他 App 的数据一样包含在你自己的备份里；这由系统和你的 Apple 账户处理，开发者接触不到。</p>
+  <p class="en" lang="en">The following is stored on your own device, and the developer cannot see it (with iCloud sync on, a copy is also kept in your own iCloud; see below):</p>
   <ul class="en" lang="en">
     <li>Reading progress: sections you have finished, where you are in each chapter and recently opened chapters;</li>
-    <li>Learning records: XP, daily activity and streak, checkpoint answers, exercises whose answers you have viewed, lab missions completed and the number of focus sprints;</li>
+    <li>Learning records: XP, daily activity and streak, checkpoint answers, exercises whose answers you have viewed, lab missions completed, the number of focus sprints, chapter quiz scores and the learning route you chose;</li>
     <li>What you write: bookmarked passages and notes;</li>
     <li>The review schedule: when each review card is next due;</li>
-    <li>Settings: book language, typeface, text size, line spacing, appearance, focus mode, speaking rate, daily goal and so on, plus your recent search terms.</li>
+    <li>Settings: book language, typeface, text size, line spacing, appearance, focus mode, speaking rate, daily goal, reminder time and so on, plus your recent search terms.</li>
   </ul>
   <p class="en" lang="en">On iPhone and iPad, deleting the app deletes all of it. Me → Settings → Data → Erase all progress deletes progress, bookmarks, notes, review cards and lab records (settings are kept); recent searches can be removed with Clear on the Search page. On a Mac, this data lives in the app's own sandbox container; to be sure it is gone, erase it in the app before deleting the app.</p>
-  <p class="en" lang="en">The app does not use iCloud sync, and data on one device is not shared with another. If you back up a whole device with iCloud Backup, a computer or Time Machine, the app's data is included in your own backup like any other app's data; that is handled by the system and your Apple Account, and the developer has no access to it.</p>
+  <h3 class="en" lang="en">iCloud sync</h3>
+  <p class="en" lang="en">When Settings → iCloud sync is on (it is on by default, and you can turn it off at any time), the app keeps a copy of your progress, learning records, bookmarks, notes and review schedule in your own iCloud (Apple's iCloud key-value storage), so your other devices signed in to the same Apple Account can pick up where you left off. Apple's system services move this data between your devices and your iCloud, and only your Apple Account can read it; the app has no server of its own, and the developer cannot see it. Settings such as text size and appearance are not synced; each device keeps its own. With sync off, this device no longer reads or writes the iCloud copy. Erase all progress also erases progress on your other devices.</p>
+  <p class="en" lang="en">If you back up a whole device with iCloud Backup, a computer or Time Machine, the app's data is included in your own backup like any other app's data; that is handled by the system and your Apple Account, and the developer has no access to it.</p>
 
   <h2>备份文件 <span class="en-title" lang="en">Backup files</span></h2>
   <p>只有你在「设置 → 数据」里点「导出备份」时，App 才会生成一个 JSON 文件，存到你自己选择的位置。文件里是你的进度、收藏、笔记和设置，没有加密，请自己保管好。App 不会把它发送到任何地方；「导入备份」也只读取你选中的那一个文件。Mac 版在 App 沙盒里运行，只能访问你亲手选择的文件。</p>
@@ -126,20 +130,26 @@
     <li>朗读使用系统自带的语音合成，在设备上把文字读出来；App 不使用麦克风，不做语音识别，文字不会发送给我们。</li>
     <li>全书搜索在设备上进行，查的是 App 里自带的索引。</li>
     <li>只有你选「复制」时，App 才会把那段文字放进剪贴板；App 不读取剪贴板里的内容。</li>
-    <li>App 不申请相机、麦克风、位置、照片、通讯录或通知权限，也不做跨 App 追踪。</li>
+    <li>每日提醒默认关闭。只有你在 App 里打开它时，App 才会请系统允许发通知；提醒由设备在本机安排，内容是有几张卡片到期、接着读哪一章，不经过任何服务器。</li>
+    <li>App 会把章节、术语和实验的标题编进系统搜索（Spotlight）的索引，让你在系统里搜得到；索引在设备上，可以在「设置」里关掉。</li>
+    <li>「报告问题」和「写信反馈」会打开你的邮件 App，邮件由你自己发出。邮件里有问题的位置、那一段话的开头、App 和系统的版本，不包含你的进度、笔记或其他数据。</li>
+    <li>App 不申请相机、麦克风、位置、照片或通讯录权限，也不做跨 App 追踪。</li>
   </ul>
   <ul class="en" lang="en">
     <li>Read-aloud uses the system's built-in speech synthesizer, which speaks the text on the device; the app does not use the microphone or speech recognition, and no text is sent to us.</li>
     <li>Search runs on the device, over an index bundled with the app.</li>
     <li>Text is placed on the clipboard only when you choose Copy; the app never reads what is on your clipboard.</li>
-    <li>The app asks for no camera, microphone, location, photo, contacts or notification permission, and does no cross-app tracking.</li>
+    <li>Daily reminders are off by default. The app asks the system for permission to send notifications only when you turn reminders on. Reminders are scheduled on the device; they say how many cards are due and where to pick up, and no server is involved.</li>
+    <li>The app adds chapter, term and lab titles to the system search (Spotlight) index so you can find them from the system. The index stays on the device, and you can turn it off in Settings.</li>
+    <li>Report a Problem and Send Feedback open your mail app, and you send the message yourself. It contains where the problem is, the start of the paragraph, and the app and system versions. It does not include your progress, notes or any other data.</li>
+    <li>The app asks for no camera, microphone, location, photo or contacts permission, and does no cross-app tracking.</li>
   </ul>
 
   <h2>网络与外部链接 <span class="en-title" lang="en">Network and external links</span></h2>
-  <p>全书内容都打包在 App 里，App 的代码不发起任何网络连接：没有服务器接口，没有统计，没有广告，内容的更新也随 App 的版本一起到。Mac 版没有申请联网权限。</p>
+  <p>全书内容都打包在 App 里，App 的代码不发起任何网络连接：没有服务器接口，没有统计，没有广告，内容的更新也随 App 的版本一起到。上面说的 iCloud 同步由 Apple 的系统服务完成，不是 App 自己联网。Mac 版没有申请联网权限。</p>
   <p>每章读完页的「来源与延伸阅读」里列有论文、标准和文档的网址。你点开其中一个时，系统会用浏览器打开它，之后适用那个网站自己的隐私政策；App 不会在链接里附加任何关于你的信息。</p>
   <p>本网站是纯静态页面，没有脚本、Cookie 和统计；它由 GitHub Pages 托管，访问记录按 GitHub 自己的政策处理。</p>
-  <p class="en" lang="en">All content is bundled in the app, and the app's code makes no network connections: there is no server API, no analytics and no ads, and content updates arrive with new versions of the app. The Mac version does not request network access at all.</p>
+  <p class="en" lang="en">All content is bundled in the app, and the app's code makes no network connections: there is no server API, no analytics and no ads, and content updates arrive with new versions of the app. The iCloud sync described above is carried out by Apple's system services, not by the app connecting on its own. The Mac version does not request network access at all.</p>
   <p class="en" lang="en">The Sources and Further Reading list on each chapter's finish page includes web addresses of papers, standards and documentation. When you tap one, the system opens it in your browser, and from there that website's own privacy policy applies; the app adds no information about you to the link.</p>
   <p class="en" lang="en">This website is plain static pages with no scripts, cookies or analytics; it is hosted on GitHub Pages, and access logs are handled under GitHub's own policy.</p>
 
